@@ -3,7 +3,7 @@
 <p align="center">https://pixelknightdev.github.io</p>
 
 
-<!-- CAT_FACT -->🐱 Daily Cat Fact: A cat has approximately 60 to 80 million olfactory cells (a human has between 5 and 20 million).<!-- /CAT_FACT -->
+<!-- CAT_FACT -->🐱 Daily Cat Fact: Tylenol and chocolate are both poisionous to cats.<!-- /CAT_FACT -->
 
 <h3>📍&nbsp&nbspAbout me </h3>
  
