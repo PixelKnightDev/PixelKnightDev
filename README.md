@@ -3,7 +3,7 @@
 <p align="center">https://pixelknightdev.github.io</p>
 
 
-<!-- CAT_FACT -->🐱 Daily Cat Fact: Cats are the world's most popular pets, outnumbering dogs by as many as three to one<!-- /CAT_FACT -->
+<!-- CAT_FACT -->🐱 Daily Cat Fact: Unlike humans, cats cannot detect sweetness which likely explains why they are not drawn to it at all.<!-- /CAT_FACT -->
 
 <h3>📍&nbsp&nbspAbout me </h3>
  
